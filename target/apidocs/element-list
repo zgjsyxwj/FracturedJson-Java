@@ -1,0 +1,5 @@
+io.github.fracturedjson.core
+io.github.fracturedjson.formatting
+io.github.fracturedjson.jackson
+io.github.fracturedjson.parser
+io.github.fracturedjson.parser.tokenizing

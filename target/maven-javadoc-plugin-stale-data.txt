@@ -1,0 +1,57 @@
+@options
+@packages
+-classpath
+'C:/Users/17717/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.18.2/jackson-databind-2.18.2.jar;C:/Users/17717/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.18.2/jackson-annotations-2.18.2.jar;C:/Users/17717/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.18.2/jackson-core-2.18.2.jar'
+-encoding
+'UTF-8'
+-public
+-source
+'21'
+-sourcepath
+'D:/IdeaProjects/FracturedJson-Java/src/main/java;D:/IdeaProjects/FracturedJson-Java/target/generated-sources/annotations'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'D:/IdeaProjects/FracturedJson-Java/target/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'FracturedJson-Java 1.0.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'FracturedJson-Java 1.0.0-SNAPSHOT API'
+io.github.fracturedjson.core
+io.github.fracturedjson.formatting
+io.github.fracturedjson.jackson
+io.github.fracturedjson.parser
+io.github.fracturedjson.parser.tokenizing
+C:\Users\17717\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.2\jackson-databind-2.18.2.jar = 1768137117924
+C:\Users\17717\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.2\jackson-annotations-2.18.2.jar = 1768137106047
+C:\Users\17717\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.2\jackson-core-2.18.2.jar = 1768137109565
+D:\IdeaProjects\FracturedJson-Java\src\main\java = 1768137057385
+D:\IdeaProjects\FracturedJson-Java\target\generated-sources\annotations = 1768230981228
+D:\IdeaProjects\FracturedJson-Java\target\apidocs\allclasses-index.html = 1768231053937
+D:\IdeaProjects\FracturedJson-Java\target\apidocs\allpackages-index.html = 1768231053938
+D:\IdeaProjects\FracturedJson-Java\target\apidocs\copy.svg = 1768231053958
+D:\IdeaProjects\FracturedJson-Java\target\apidocs\element-list = 1768231053855
+D:\IdeaProjects\FracturedJson-Java\target\apidocs\help-doc.html = 1768231053957
+D:\IdeaProjects\FracturedJson-Java\target\apidocs\index-all.html = 1768231053953
+D:\IdeaProjects\FracturedJson-Java\target\apidocs\index.html = 1768231053928
+D:\IdeaProjects\FracturedJson-Java\target\apidocs\link.svg = 1768231053959
+D:\IdeaProjects\FracturedJson-Java\target\apidocs\member-search-index.js = 1768231053940
+D:\IdeaProjects\FracturedJson-Java\target\apidocs\module-search-index.js = 1768231053938
+D:\IdeaProjects\FracturedJson-Java\target\apidocs\overview-summary.html = 1768231053955
+D:\IdeaProjects\FracturedJson-Java\target\apidocs\overview-tree.html = 1768231053925
+D:\IdeaProjects\FracturedJson-Java\target\apidocs\package-search-index.js = 1768231053939
+D:\IdeaProjects\FracturedJson-Java\target\apidocs\script.js = 1768231053958
+D:\IdeaProjects\FracturedJson-Java\target\apidocs\search-page.js = 1768231053961
+D:\IdeaProjects\FracturedJson-Java\target\apidocs\search.html = 1768231053954
+D:\IdeaProjects\FracturedJson-Java\target\apidocs\search.js = 1768231053960
+D:\IdeaProjects\FracturedJson-Java\target\apidocs\serialized-form.html = 1768231053876
+D:\IdeaProjects\FracturedJson-Java\target\apidocs\stylesheet.css = 1768231053957
+D:\IdeaProjects\FracturedJson-Java\target\apidocs\tag-search-index.js = 1768231053940
+D:\IdeaProjects\FracturedJson-Java\target\apidocs\type-search-index.js = 1768231053939
